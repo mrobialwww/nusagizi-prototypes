@@ -1,16 +1,19 @@
-# nusagizi
+# 📱 Nusagizi (Prototype)
 
-A new Flutter project.
+**Nusagizi** merupakan prototype aplikasi berbasis kecerdasan buatan yang memanfaatkan kamera smartphone untuk membantu pemantauan gizi dan pertumbuhan anak secara mandiri.
 
-## Getting Started
+Prototype ini menampilkan konsep utama aplikasi melalui fitur analisis asupan nutrisi dari makanan serta pemantauan tren pertumbuhan fisik, dengan tujuan mendukung deteksi dini risiko stunting dan meningkatkan kesadaran gizi keluarga.
 
-This project is a starting point for a Flutter application.
+Versi ini masih berupa tahap awal pengembangan dan akan terus disempurnakan pada rilis berikutnya.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Download APK
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 📦 [Download APK](https://github.com/mrobialwww/nusagizi-prototypes/releases/download/nusagizi-v0.1/Nusagizi.apk)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 Tujuan Prototype
+
+Prototype ini dibuat untuk:
+
+- Mendemonstrasikan konsep aplikasi NusaGizi
+- Menguji alur penggunaan utama
+- Menjadi dasar pengembangan ke versi selanjutnya
